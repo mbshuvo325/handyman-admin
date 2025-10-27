@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle badge -->
+  <circle cx="200" cy="200" r="140" fill="#FF8C00" opacity="0.15"/>
+  
+  <!-- Main house shape -->
+  <path d="M 200 80 L 300 140 L 300 260 L 100 260 L 100 140 Z" fill="#FF8C00"/>
+  
+  <!-- House roof outline -->
+  <path d="M 200 80 L 300 140 L 100 140 Z" fill="#FF6B00"/>
+  
+  <!-- Door -->
+  <rect x="170" y="200" width="60" height="60" fill="#FFFFFF" opacity="0.3"/>
+  
+  <!-- Window -->
+  <rect x="120" y="160" width="40" height="35" fill="#FFFFFF" opacity="0.3"/>
+  <line x1="140" y1="160" x2="140" y2="195" stroke="#FF8C00" stroke-width="3"/>
+  <line x1="120" y1="177" x2="160" y2="177" stroke="#FF8C00" stroke-width="3"/>
+  
+  <!-- Hammer tool -->
+  <g transform="translate(200, 220)">
+    <rect x="-8" y="-50" width="16" height="70" fill="#1A3A52" transform="rotate(45)"/>
+    <rect x="-25" y="-65" width="50" height="20" rx="3" fill="#1A3A52" transform="rotate(45)"/>
+  </g>
+  
+
+</svg>
