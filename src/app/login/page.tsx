@@ -14,7 +14,7 @@ export default function LoginPage() {
     // login functionality here
     //setToken(res.data.token);
     //setRole(res.data.user.role);
-    console.log(email);
+    //console.log(email);
     router.push("/dashboard");
   };
 
